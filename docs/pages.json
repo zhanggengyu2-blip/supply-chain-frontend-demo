@@ -1,0 +1,225 @@
+[
+  {
+    "module": "ERP",
+    "title": "业务概览",
+    "view": "erp/home",
+    "path": "/erp/home"
+  },
+  {
+    "module": "ERP",
+    "title": "单品资料",
+    "view": "erp/product/product",
+    "path": "/erp/product/product"
+  },
+  {
+    "module": "ERP",
+    "title": "商品分类",
+    "view": "erp/product/category",
+    "path": "/erp/product/category"
+  },
+  {
+    "module": "ERP",
+    "title": "计量单位",
+    "view": "erp/product/unit",
+    "path": "/erp/product/unit"
+  },
+  {
+    "module": "ERP",
+    "title": "供应商管理",
+    "view": "erp/purchase/supplier",
+    "path": "/erp/purchase/supplier"
+  },
+  {
+    "module": "ERP",
+    "title": "采购订单",
+    "view": "erp/purchase/order",
+    "path": "/erp/purchase/order"
+  },
+  {
+    "module": "ERP",
+    "title": "采购入库",
+    "view": "erp/purchase/in",
+    "path": "/erp/purchase/in"
+  },
+  {
+    "module": "ERP",
+    "title": "客户资料",
+    "view": "erp/sale/customer",
+    "path": "/erp/sale/customer"
+  },
+  {
+    "module": "ERP",
+    "title": "销售订单",
+    "view": "erp/sale/order",
+    "path": "/erp/sale/order"
+  },
+  {
+    "module": "ERP",
+    "title": "即时库存",
+    "view": "erp/stock/stock",
+    "path": "/erp/stock/stock"
+  },
+  {
+    "module": "ERP",
+    "title": "库存预警分析表",
+    "view": "erp/stock/alerts",
+    "path": "/erp/stock/alerts"
+  },
+  {
+    "module": "ERP",
+    "title": "库存流水",
+    "view": "erp/stock/record",
+    "path": "/erp/stock/record",
+    "sharedWith": ["WMS"]
+  },
+  {
+    "module": "WMS",
+    "title": "仓储概览",
+    "view": "wms/home",
+    "path": "/wms/home"
+  },
+  {
+    "module": "WMS",
+    "title": "仓库管理",
+    "view": "wms/md/warehouse",
+    "path": "/wms/md/warehouse"
+  },
+  {
+    "module": "WMS",
+    "title": "仓储规格",
+    "view": "wms/md/item",
+    "path": "/wms/md/item"
+  },
+  {
+    "module": "WMS",
+    "title": "商品品牌",
+    "view": "wms/md/item/brand",
+    "path": "/wms/md/item/brand"
+  },
+  {
+    "module": "WMS",
+    "title": "仓库入库",
+    "view": "wms/order/receipt",
+    "path": "/wms/order/receipt"
+  },
+  {
+    "module": "WMS",
+    "title": "出库管理",
+    "view": "wms/order/shipment",
+    "path": "/wms/order/shipment"
+  },
+  {
+    "module": "WMS",
+    "title": "移库管理",
+    "view": "wms/order/movement",
+    "path": "/wms/order/movement"
+  },
+  {
+    "module": "WMS",
+    "title": "库存盘点",
+    "view": "wms/order/check",
+    "path": "/wms/order/check"
+  },
+  {
+    "module": "WMS",
+    "title": "仓储库存",
+    "view": "wms/inventory/index",
+    "path": "/wms/inventory/index"
+  },
+  {
+    "module": "OMS",
+    "title": "履约监控",
+    "view": "oms/home",
+    "path": "/oms/home"
+  },
+  {
+    "module": "OMS",
+    "title": "履约订单",
+    "view": "oms/orders",
+    "path": "/oms/orders"
+  },
+  {
+    "module": "OMS",
+    "title": "履约分配",
+    "view": "oms/fulfillment",
+    "path": "/oms/fulfillment"
+  },
+  {
+    "module": "OMS",
+    "title": "异常管理",
+    "view": "oms/exceptions",
+    "path": "/oms/exceptions"
+  },
+  {
+    "module": "OMS",
+    "title": "渠道接入",
+    "view": "oms/channels",
+    "path": "/oms/channels"
+  },
+  {
+    "module": "OMS",
+    "title": "订单同步",
+    "view": "oms/sync",
+    "path": "/oms/sync"
+  },
+  {
+    "module": "SETTINGS",
+    "title": "开放平台配置",
+    "view": "settings/platforms",
+    "path": "/settings/platforms"
+  },
+  {
+    "module": "ERP",
+    "title": "采购预测",
+    "view": "erp/planning/forecast",
+    "path": "/erp/planning/forecast"
+  },
+  {
+    "module": "ERP",
+    "title": "补货策略设置",
+    "view": "erp/planning/policy",
+    "path": "/erp/planning/policy"
+  },
+  {
+    "module": "ERP",
+    "title": "采购申请",
+    "view": "erp/planning/request",
+    "path": "/erp/planning/request"
+  },
+  {
+    "module": "OMS",
+    "title": "商品销量分析",
+    "view": "oms/sales-analysis",
+    "path": "/oms/sales-analysis"
+  },
+  {
+    "module": "WMS",
+    "title": "库龄分析表",
+    "view": "wms/inventory/aging",
+    "path": "/wms/inventory/aging"
+  },
+  {
+    "module": "ERP",
+    "title": "制造 BOM 管理",
+    "view": "erp/product/bom",
+    "path": "/erp/product/bom"
+  },
+  {
+    "module": "ERP",
+    "title": "组合商品管理",
+    "view": "erp/product/bundle",
+    "path": "/erp/product/bundle"
+  },
+  {
+    "module": "SETTINGS",
+    "title": "部门管理",
+    "view": "settings/departments",
+    "path": "/settings/departments"
+  },
+  {
+    "module": "SETTINGS",
+    "title": "用户管理",
+    "view": "settings/users",
+    "path": "/settings/users"
+  }
+]

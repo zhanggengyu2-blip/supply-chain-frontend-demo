@@ -1,0 +1,26 @@
+[
+  {
+    "platform": "jd",
+    "source": "https://github.com/Comsenz/discuz-uniapp/blob/master/src/static/jingdong.svg",
+    "sha": "d90c162b1a64d40ddc51622c04a21697fc4e8d15",
+    "note": "公共仓库保存的品牌标识，商标属于各平台；未表示合作或认证"
+  },
+  {
+    "platform": "pdd",
+    "source": "https://github.com/Comsenz/discuz-uniapp/blob/master/src/static/pinduoduo.svg",
+    "sha": "73e8b966348dce533d053d868a59721fb8c34c0c",
+    "note": "公共仓库保存的品牌标识，商标属于各平台；未表示合作或认证"
+  },
+  {
+    "platform": "taobao",
+    "source": "https://github.com/Comsenz/discuz-uniapp/blob/master/src/static/taobao.svg",
+    "sha": "4f5a2e5eee6dc140f7f08eeb9d30cd406332ff0a",
+    "note": "公共仓库保存的品牌标识，商标属于各平台；未表示合作或认证"
+  },
+  {
+    "platform": "douyin",
+    "source": "https://github.com/bytedance/IconPark/blob/master/source/Brand/tiktok.svg",
+    "sha": "f7f03512ce697e3b925e7bd9a79bc4bbbcd05b30",
+    "note": "字节跳动IconPark品牌图标，非平台官方彩色Logo"
+  }
+]

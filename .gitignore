@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.cache/
+*.log
+backups/
+exports/
+docs/evidence/
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example

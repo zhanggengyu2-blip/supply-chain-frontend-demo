@@ -1,0 +1,572 @@
+[
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/finance/account/index.ts",
+    "target": "src/api/erp/finance/account/index.ts",
+    "sourceSha256": "00d197b53cd7f19205e03ecef553b82cea69167251b3ac0b834bf15cd6038019"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/product/category/index.ts",
+    "target": "src/api/erp/product/category/index.ts",
+    "sourceSha256": "408890c36db50859f06649f23f7371ae26de82a51538e526fde663e41557fdcf"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/product/product/index.ts",
+    "target": "src/api/erp/product/product/index.ts",
+    "sourceSha256": "6f3cd4a78ab6f4c39fa57e04a666125c4a1e6acfbad7fc8b367047e5975f60ef"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/product/unit/index.ts",
+    "target": "src/api/erp/product/unit/index.ts",
+    "sourceSha256": "9b8c207487bc5604c5fcbc2112620568d7aa4a571f641d1c173ed0d5fccba2a0"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/purchase/in/index.ts",
+    "target": "src/api/erp/purchase/in/index.ts",
+    "sourceSha256": "d55ac0d068293f83cd0a3ca073fdebbf8e049b00431fe19d405cb5763b5038b5"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/purchase/order/index.ts",
+    "target": "src/api/erp/purchase/order/index.ts",
+    "sourceSha256": "adfce7b4a114cb70dc823e6dc57699936d07f334e590c23caab36cf7d2af6d9d"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/purchase/supplier/index.ts",
+    "target": "src/api/erp/purchase/supplier/index.ts",
+    "sourceSha256": "4d450a86d5759ad6dd310dd6b61b40815d31ce703f92ac3c5f53f4a55610ae65"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/sale/customer/index.ts",
+    "target": "src/api/erp/sale/customer/index.ts",
+    "sourceSha256": "0d8cbbfb715cf9402c3677ed59d2b55020411063239782c9dbfb41353d46a79f"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/sale/order/index.ts",
+    "target": "src/api/erp/sale/order/index.ts",
+    "sourceSha256": "bb05fbb0b3e277dd515af13ec9349e39c9f88e931a1435ddc7eee96c90a88358"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/statistics/purchase/index.ts",
+    "target": "src/api/erp/statistics/purchase/index.ts",
+    "sourceSha256": "6b21a44c48c5e8bf54bf857da51a25ca3e3fdd3af37d46bc1c87c4209a0bcc27"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/statistics/sale/index.ts",
+    "target": "src/api/erp/statistics/sale/index.ts",
+    "sourceSha256": "d8201031ccbce135f03dbe1fcae91ee229a6a09465ee59c7545a1de4dbc962fe"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/stock/record/index.ts",
+    "target": "src/api/erp/stock/record/index.ts",
+    "sourceSha256": "a1efe88c86e143f81a1dfbdcd3c33e687948bbdf9b31d50c666c480b713ddbc1"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/stock/stock/index.ts",
+    "target": "src/api/erp/stock/stock/index.ts",
+    "sourceSha256": "9a2fc7081456bf8cd1c2e286ab3b060d171ad36589a67feb0e69a9645c67aadf"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/erp/stock/warehouse/index.ts",
+    "target": "src/api/erp/stock/warehouse/index.ts",
+    "sourceSha256": "b3c731333c845e8de4d502c5d6ec5bd1387d42ef2ad433bb5ff53e148c3baaee"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/home/index.ts",
+    "target": "src/api/wms/home/index.ts",
+    "sourceSha256": "291aea8f23b2d74e0cccc17bb6a9c86d288f00b6eb84280472b2932b1a54a46a"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/inventory/history/index.ts",
+    "target": "src/api/wms/inventory/history/index.ts",
+    "sourceSha256": "ca87e9375ce25c07e49165ec79b7295a3057b7e841ef52efb9b4c35fe805aff3"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/inventory/index.ts",
+    "target": "src/api/wms/inventory/index.ts",
+    "sourceSha256": "6a7852114f7e65fe13815f115a1ef01bd44c151b92246e1bebf7d41c59261b53"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/md/item/brand/index.ts",
+    "target": "src/api/wms/md/item/brand/index.ts",
+    "sourceSha256": "1aa5f11fddf98f4256e2ec80aaa9cb8603315b3484d36ecec7cae0669bf8fdb7"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/md/item/category/index.ts",
+    "target": "src/api/wms/md/item/category/index.ts",
+    "sourceSha256": "f101aee4eab528c4cabff731af3ae91ca7221f0914c50b514a4bdccc35dbe1c5"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/md/item/index.ts",
+    "target": "src/api/wms/md/item/index.ts",
+    "sourceSha256": "05357664a916763c0531c4064c5dff6ac6aa95fe52e5000b9f79b811c93ee6bc"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/md/item/sku/index.ts",
+    "target": "src/api/wms/md/item/sku/index.ts",
+    "sourceSha256": "b5d26a34bbe547e564711b486575c2b2861cb520eb7eef07d00b8f87c5c4b8ff"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/md/merchant/index.ts",
+    "target": "src/api/wms/md/merchant/index.ts",
+    "sourceSha256": "dbe2c0475a65d1a9f10e3342b4c02b05f7233a8039392404c1842fb1fc56b48b"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/md/warehouse/index.ts",
+    "target": "src/api/wms/md/warehouse/index.ts",
+    "sourceSha256": "126de319421d1028b33f2c280c49d84d95232b32d9d48b2df05ea130adf4b12c"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/order/check/detail/index.ts",
+    "target": "src/api/wms/order/check/detail/index.ts",
+    "sourceSha256": "252aefa8e3e51ed3bb911bfd046574ed134530ea34b0beb7fb99c7898d22c969"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/order/check/index.ts",
+    "target": "src/api/wms/order/check/index.ts",
+    "sourceSha256": "27a32e710166e9c87ce76d15026afbf4f67b1599edc8ae26b3a80ce8afe942cd"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/order/movement/detail/index.ts",
+    "target": "src/api/wms/order/movement/detail/index.ts",
+    "sourceSha256": "a02fa93a92cde208bcb2ff444a33f2681aa1b3801421b4d642bc9f740964e7c7"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/order/movement/index.ts",
+    "target": "src/api/wms/order/movement/index.ts",
+    "sourceSha256": "4ea5b756d5ba5541a26aa6fb9a54cc70aa352b1b36ee81a51edbfd86eb87910a"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/order/receipt/detail/index.ts",
+    "target": "src/api/wms/order/receipt/detail/index.ts",
+    "sourceSha256": "12061a92b19e4ffc6c3684bcd8a6e5a843fc9c5278e4d7679d18bbaced7d60c7"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/order/receipt/index.ts",
+    "target": "src/api/wms/order/receipt/index.ts",
+    "sourceSha256": "7ee46b535fa8b685f2d6d3cdd79ce1374e7221436ab00f4a53a46252ed914016"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/order/shipment/detail/index.ts",
+    "target": "src/api/wms/order/shipment/detail/index.ts",
+    "sourceSha256": "df80ff7994df8e0421062e32ccf833443ff4dec9f0412bde3ad554e15ffdd6aa"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/api/wms/order/shipment/index.ts",
+    "target": "src/api/wms/order/shipment/index.ts",
+    "sourceSha256": "45591170fd32d311d55c104801f17563f2c8cb2851cd809fbf6b21bf92704892"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/components/Card/index.ts",
+    "target": "src/components/Card/index.ts",
+    "sourceSha256": "dbb6ef26c707f99c2a699c722494badf9da424fc51126c4ce5521ff0e139ff5f"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/components/Card/src/CardTitle.vue",
+    "target": "src/components/Card/src/CardTitle.vue",
+    "sourceSha256": "f3636fbd02c4b70aef56fd69f65db40cbca331030ddba0404f13dcbe1b20a429"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/components/ContentWrap/src/ContentWrap.vue",
+    "target": "src/components/ContentWrap/src/ContentWrap.vue",
+    "sourceSha256": "38f841a188abc7b697dafc0ff61b60c131ffeeb91f0a529451aee86ec371a7f6"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/components/Dialog/src/Dialog.vue",
+    "target": "src/components/Dialog/src/Dialog.vue",
+    "sourceSha256": "4b05d1712a8ce2f65d0902c8aa6ab9c84fac2190eb375322a030da79a37f746e"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/components/Pagination/index.vue",
+    "target": "src/components/Pagination/index.vue",
+    "sourceSha256": "b66eef99182de38247044e1836b749830991f083f4455638c21b08fbe8fe6def"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/utils/color.ts",
+    "target": "src/utils/color.ts",
+    "sourceSha256": "b22279f94f8b5c26cc3d1df80dcb16737a5390774332c33ec631438fbee443f3"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/utils/constants.ts",
+    "target": "src/utils/constants.ts",
+    "sourceSha256": "df47b47e55c08e23dcd37c331289e26db4036b39d21cafbe196979fd152f6d90"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/utils/formatTime.ts",
+    "target": "src/utils/formatTime.ts",
+    "sourceSha256": "661477d0bf3f2cdc63c9a67f34da574f243ac3a08921c3b01f78789530acc89c"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/utils/index.ts",
+    "target": "src/utils/index.ts",
+    "sourceSha256": "e857732d898cf0b686fd3c408223ad64271925fd34fec290f464c40c11296bf6"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/utils/is.ts",
+    "target": "src/utils/is.ts",
+    "sourceSha256": "2b86f8bc828b57f9ec18bb09d315f7666bd7ff74e0f65521f77eb8cc0786599c"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/utils/propTypes.ts",
+    "target": "src/utils/propTypes.ts",
+    "sourceSha256": "03a03dad6fab7c5ab84077f3426c8436dbfcf84e6ba2664f314bf4befcd549cb"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/utils/tree.ts",
+    "target": "src/utils/tree.ts",
+    "sourceSha256": "86e3c782386dddf456691051f20c14d5169dd9ed3f342e4bb08aaf7057639051"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/home/components/SummaryCard.vue",
+    "target": "src/views/erp/home/components/SummaryCard.vue",
+    "sourceSha256": "3b2bc475b95357059d53fe5f1028ccf0f4a991cbef72bf35ac2df5f9b093c8ac"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/home/components/TimeSummaryChart.vue",
+    "target": "src/views/erp/home/components/TimeSummaryChart.vue",
+    "sourceSha256": "266061bdf3b5d1546f48f34b8eac36191a594861572cbe3434e7edac7b69df20"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/home/index.vue",
+    "target": "src/views/erp/home/index.vue",
+    "sourceSha256": "e74bf6fb9f8ef34b2c6df7fab108dbac8f2a62e805789c3bb367cb5a8d518e3c"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/product/category/ProductCategoryForm.vue",
+    "target": "src/views/erp/product/category/ProductCategoryForm.vue",
+    "sourceSha256": "3e452b4874996fa6248e22350323f6b342740b27c57bb028db9579a81e827bb0"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/product/category/index.vue",
+    "target": "src/views/erp/product/category/index.vue",
+    "sourceSha256": "26ac96b8ad2d3221df3d093069d0a5edcf1fa7410efaccd4744391887930d472"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/product/product/ProductForm.vue",
+    "target": "src/views/erp/product/product/ProductForm.vue",
+    "sourceSha256": "c047407b9ee778a34e1c376f4cc5710eec7e8cf71e484ce8716808823c904bcc"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/product/product/index.vue",
+    "target": "src/views/erp/product/product/index.vue",
+    "sourceSha256": "762241da3e5d16eb6cb35ecd479e700cb0a3bd3450d308c0fc29299c1bafa3eb"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/product/unit/ProductUnitForm.vue",
+    "target": "src/views/erp/product/unit/ProductUnitForm.vue",
+    "sourceSha256": "d063d4f2b8991f97eab71c0c9ccdc18045f085d2c369d2c2b2ae61c96b1c971a"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/product/unit/index.vue",
+    "target": "src/views/erp/product/unit/index.vue",
+    "sourceSha256": "b9f58eb1186ae93432f769281a42b9562988088c3fcb019425023abbe4f6516e"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/purchase/in/PurchaseInForm.vue",
+    "target": "src/views/erp/purchase/in/PurchaseInForm.vue",
+    "sourceSha256": "65be5c7eb7b4be3f1fd1c32b84fd4da52f4afc23a414b4fddfcabc51fbfd8320"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/purchase/in/components/PurchaseInItemForm.vue",
+    "target": "src/views/erp/purchase/in/components/PurchaseInItemForm.vue",
+    "sourceSha256": "b5661a556a247fac072065c0cb7410768d3c531963eb30b44a0880f98c1f710c"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/purchase/in/index.vue",
+    "target": "src/views/erp/purchase/in/index.vue",
+    "sourceSha256": "e16f1cc174080cd744fa2865aae9aa6637414bbc4a7ae313d32ae1c582c00b46"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/purchase/order/PurchaseOrderForm.vue",
+    "target": "src/views/erp/purchase/order/PurchaseOrderForm.vue",
+    "sourceSha256": "78ae80851fd9fff00d3a2e20f2a9c7064f5ddc5771cde7562b5b82a67faa8aea"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/purchase/order/components/PurchaseOrderInEnableList.vue",
+    "target": "src/views/erp/purchase/order/components/PurchaseOrderInEnableList.vue",
+    "sourceSha256": "451ef95f7402e9065d61e6343f4c22c96b87998776ac97f4a99c756dad36dc46"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/purchase/order/components/PurchaseOrderItemForm.vue",
+    "target": "src/views/erp/purchase/order/components/PurchaseOrderItemForm.vue",
+    "sourceSha256": "3834a99b42defb0d57dc4cc9035a9a49e8384c3f7dc2ffe77cd137b0847ad8bf"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/purchase/order/index.vue",
+    "target": "src/views/erp/purchase/order/index.vue",
+    "sourceSha256": "c3089eb5513a7743c99c25f18c60a66d2676be777d6a7acc15aadd8cf89535fa"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/purchase/supplier/SupplierForm.vue",
+    "target": "src/views/erp/purchase/supplier/SupplierForm.vue",
+    "sourceSha256": "e632ec5a4a8faf71b4ff78625ccb459a092eb8d42ff0af990455dcc702f8d3ec"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/purchase/supplier/index.vue",
+    "target": "src/views/erp/purchase/supplier/index.vue",
+    "sourceSha256": "d02f9236e69b1b3ccc400e1a9b31b09854fec5525d45e9572679f29743caf7b5"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/sale/customer/CustomerForm.vue",
+    "target": "src/views/erp/sale/customer/CustomerForm.vue",
+    "sourceSha256": "6cfeaa5001734ab1c02e3fd5c59c5ad41a2ddfa48ba7e289533188b4afae357d"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/sale/customer/index.vue",
+    "target": "src/views/erp/sale/customer/index.vue",
+    "sourceSha256": "32aa77552f353ea39ca96de9b6795cfa34694723d8907d688198de1e569a09de"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/sale/order/SaleOrderForm.vue",
+    "target": "src/views/erp/sale/order/SaleOrderForm.vue",
+    "sourceSha256": "8bd1828b4ea78e1e0d2ac28ece65160a588e60877d867abe91c008eb71ab152a"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/sale/order/components/SaleOrderItemForm.vue",
+    "target": "src/views/erp/sale/order/components/SaleOrderItemForm.vue",
+    "sourceSha256": "eaf1e00ba4d52d6a71a40d2b32ae96ae24f52d03b43610e38cdc0d93464d45e1"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/sale/order/index.vue",
+    "target": "src/views/erp/sale/order/index.vue",
+    "sourceSha256": "237821a082207752a86a50251f8b27f25a71d48b7d2964b0820d6d0303b91465"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/stock/record/index.vue",
+    "target": "src/views/erp/stock/record/index.vue",
+    "sourceSha256": "6b7b2b716329eb51ebe688c0c5c8fa2dd7ede0c072bdda3d693797bb5d526ab8"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/stock/stock/index.vue",
+    "target": "src/views/erp/stock/stock/index.vue",
+    "sourceSha256": "29a3e4292f8f0ce71c4f7694222650137d6a0f766a2b3e92ce70fba2b91e49f7"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/stock/warehouse/WarehouseForm.vue",
+    "target": "src/views/erp/stock/warehouse/WarehouseForm.vue",
+    "sourceSha256": "555210ef808e4dc66b0ab85c557ebc735aea46e8fe53ba0c985de11d53eaacc7"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/erp/stock/warehouse/index.vue",
+    "target": "src/views/erp/stock/warehouse/index.vue",
+    "sourceSha256": "857a4a8a8d8b744098249b7928bb5b0ad8731142e196b3ed8717e8781bc3618f"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/mes/utils/constants.ts",
+    "target": "src/views/mes/utils/constants.ts",
+    "sourceSha256": "c557c8be6c18a4112a5b63e2a66e36a7eb65b054bb83312db335a0e7876cfd5f"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/mes/wm/barcode/components/Barcode.vue",
+    "target": "src/views/mes/wm/barcode/components/Barcode.vue",
+    "sourceSha256": "cfa03ea5874ccfd5b94c244344ab1c7d95cbb46eb95de66fd3bf24a39d70cd9b"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/home/components/WmsHomeInventoryCharts.vue",
+    "target": "src/views/wms/home/components/WmsHomeInventoryCharts.vue",
+    "sourceSha256": "c567e6711e12b0cdbf4780e3667cfe95cea52a7385749f700a90b0996ee4fabf"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/home/components/WmsHomeOrderSummaryCards.vue",
+    "target": "src/views/wms/home/components/WmsHomeOrderSummaryCards.vue",
+    "sourceSha256": "ccca5f27fbda902ac5f7b08d5cc4ab05662c94b22075d1213c19e60ed454895f"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/home/components/WmsHomeOrderTrendChart.vue",
+    "target": "src/views/wms/home/components/WmsHomeOrderTrendChart.vue",
+    "sourceSha256": "397472f6de85779461a5ffc4665202cd8cd3569f8d80b93aad0e4365fa9bfb30"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/home/index.vue",
+    "target": "src/views/wms/home/index.vue",
+    "sourceSha256": "3eb6b226096becc10a4da8ee7a115123fce5c0c839e2bcfa7f7b123caf6774b6"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/inventory/components/InventorySelect.vue",
+    "target": "src/views/wms/inventory/components/InventorySelect.vue",
+    "sourceSha256": "aec15d38636d1d69b24e227ddf008f5d0823d40c0c4ad20f8b5ad53817ede40a"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/inventory/history/index.vue",
+    "target": "src/views/wms/inventory/history/index.vue",
+    "sourceSha256": "59a1c23142ff47734d1544d70fd85dbd98fbd84dac546d4ac408fb5ca33a79f7"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/inventory/index/index.vue",
+    "target": "src/views/wms/inventory/index/index.vue",
+    "sourceSha256": "2e1edfcf030c1948705d4bd6663132a773403f45a9ec7004bcbdc92045a7b467"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/ItemForm.vue",
+    "target": "src/views/wms/md/item/ItemForm.vue",
+    "sourceSha256": "4ec319d1ea9a2c830ba678d06794d3cb47c3a5e83b5a0bcc287f33418a908aaa"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/brand/ItemBrandForm.vue",
+    "target": "src/views/wms/md/item/brand/ItemBrandForm.vue",
+    "sourceSha256": "22b5d92988696f85d39701f0d0819886414f9e4587586f9ac8802bd2fecd01a7"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/brand/components/ItemBrandSelect.vue",
+    "target": "src/views/wms/md/item/brand/components/ItemBrandSelect.vue",
+    "sourceSha256": "e88edf814186ecb712c582ccad1b9e153bfc4d50a12a15abbc7cf890b8206759"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/brand/index.vue",
+    "target": "src/views/wms/md/item/brand/index.vue",
+    "sourceSha256": "77677b569f48ccb7fdb506a2b7d7ea70de5fa02d803ad0903c87ebf06be39b13"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/category/ItemCategoryForm.vue",
+    "target": "src/views/wms/md/item/category/ItemCategoryForm.vue",
+    "sourceSha256": "5d9c569cd7cb236f0b37ed1e50a307b4d414e5c1d54c09b9b33baa0c0e2e9614"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/category/components/ItemCategorySelect.vue",
+    "target": "src/views/wms/md/item/category/components/ItemCategorySelect.vue",
+    "sourceSha256": "c6c6df13cd907ae0b2a918b239a8d377bb5021243308654e6256e239278ea1f8"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/category/components/ItemCategoryTree.vue",
+    "target": "src/views/wms/md/item/category/components/ItemCategoryTree.vue",
+    "sourceSha256": "3b0a6add0675c4d16d017c52173b5179ddea79b02c202dd2433cc6e067ccde59"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/category/index.vue",
+    "target": "src/views/wms/md/item/category/index.vue",
+    "sourceSha256": "0df857031e6c5abefb293f3ad69c713efc9e9d76b1a97ca457076edd46906843"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/index.vue",
+    "target": "src/views/wms/md/item/index.vue",
+    "sourceSha256": "d7e8ce5d12c81dcf8f89f61a7db99efe7555245a44f34446f74cfd3a566d7c24"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/item/sku/components/ItemSkuSelect.vue",
+    "target": "src/views/wms/md/item/sku/components/ItemSkuSelect.vue",
+    "sourceSha256": "ce7f98869a09de45be71ed94c7b31d4460d9e10436cdac500543bb2017499cce"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/merchant/MerchantForm.vue",
+    "target": "src/views/wms/md/merchant/MerchantForm.vue",
+    "sourceSha256": "c0794477c92bc0bbf61f3d73fb1282d3647221fadeb6ed27b1414389fbab0709"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/merchant/components/MerchantSelect.vue",
+    "target": "src/views/wms/md/merchant/components/MerchantSelect.vue",
+    "sourceSha256": "dac5f3cda21c18ee9b307e61a76203fe20670f33b5b9f974d4a1effb9b4faddc"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/merchant/index.vue",
+    "target": "src/views/wms/md/merchant/index.vue",
+    "sourceSha256": "a6ec26cf542aed15a9624df0f3a45ffe42af93224faf58c262500aa8d11fc649"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/warehouse/WarehouseForm.vue",
+    "target": "src/views/wms/md/warehouse/WarehouseForm.vue",
+    "sourceSha256": "bac3bb4648b30b9cc70bf01ca23879835e3043836db800a54bcdedac5909f3bf"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/warehouse/components/WarehouseSelect.vue",
+    "target": "src/views/wms/md/warehouse/components/WarehouseSelect.vue",
+    "sourceSha256": "e5381ee740467be5142eac8867853fef3a52b5166fcf0037c6c04aa3a5ab4f0e"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/md/warehouse/index.vue",
+    "target": "src/views/wms/md/warehouse/index.vue",
+    "sourceSha256": "737d12b0a79e4da6b7983f742917b11e95f8e15a11ed2e9be0c8dcc479ab580f"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/check/CheckOrderDetail.vue",
+    "target": "src/views/wms/order/check/CheckOrderDetail.vue",
+    "sourceSha256": "76060cccee86218fa1477caf594217d966dbe6503cff5e56d43963567c59bc68"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/check/CheckOrderForm.vue",
+    "target": "src/views/wms/order/check/CheckOrderForm.vue",
+    "sourceSha256": "65d20d4b91403df406bbeeb438acf46d3e7479aaeb67e8b0bffb8c2dbad9ffaa"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/check/CheckOrderPrint.vue",
+    "target": "src/views/wms/order/check/CheckOrderPrint.vue",
+    "sourceSha256": "284d3ca7b5082e20bb1ae4deddd9873ec109d2543b7927dd8e392cd17e8c01db"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/check/index.vue",
+    "target": "src/views/wms/order/check/index.vue",
+    "sourceSha256": "6f54aaaa08033ea854c0e10ffc909e6a54fbab1e300acf4188ca05fb2b630eb5"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/movement/MovementOrderDetail.vue",
+    "target": "src/views/wms/order/movement/MovementOrderDetail.vue",
+    "sourceSha256": "4bfa768b15a892990dce74dae572744555369e011a5756a1d151270fde4a6b94"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/movement/MovementOrderForm.vue",
+    "target": "src/views/wms/order/movement/MovementOrderForm.vue",
+    "sourceSha256": "08a09610c8d83247565e24a305e92f07f2813bd76ec6cd5484ccfbb2d1e758c7"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/movement/MovementOrderPrint.vue",
+    "target": "src/views/wms/order/movement/MovementOrderPrint.vue",
+    "sourceSha256": "2b7c2b018f9f5f6d5ba93d9094de0bdaaa1add819cff7c26dacc04c31260c9a8"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/movement/index.vue",
+    "target": "src/views/wms/order/movement/index.vue",
+    "sourceSha256": "af81359f8bac5f0a00285dcf72f36ae167d8a290b84c3c9b535c91d8505e07bb"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/receipt/ReceiptOrderDetail.vue",
+    "target": "src/views/wms/order/receipt/ReceiptOrderDetail.vue",
+    "sourceSha256": "31eaaf864500dcdea7d90340b8a1befa7fe9e5dfcf45d8b635edcf5eaecb5f6d"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/receipt/ReceiptOrderForm.vue",
+    "target": "src/views/wms/order/receipt/ReceiptOrderForm.vue",
+    "sourceSha256": "222bc0886287a9479c5c1797acc3e1c8958ce984d8ef225daf06bd89119f7c91"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/receipt/ReceiptOrderPrint.vue",
+    "target": "src/views/wms/order/receipt/ReceiptOrderPrint.vue",
+    "sourceSha256": "fa484cfc4a5a71c3a48503146e9a5908450fad0cdd6ba87f7fdebb9f72c29f4c"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/receipt/index.vue",
+    "target": "src/views/wms/order/receipt/index.vue",
+    "sourceSha256": "602688fc7f600c57c8df437ace1860fc947d99706f8f56802c3ca5a9f5e5828c"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/shipment/ShipmentOrderDetail.vue",
+    "target": "src/views/wms/order/shipment/ShipmentOrderDetail.vue",
+    "sourceSha256": "432ab0eceaa1367c3a9fb9479ace2c969547a33a4cae4b72a9d41ff7d4b899f6"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/shipment/ShipmentOrderForm.vue",
+    "target": "src/views/wms/order/shipment/ShipmentOrderForm.vue",
+    "sourceSha256": "ace8051c93c31e232345f9b18009e32c0888a314da84e1336ab5e397695b5a7f"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/shipment/ShipmentOrderPrint.vue",
+    "target": "src/views/wms/order/shipment/ShipmentOrderPrint.vue",
+    "sourceSha256": "cafe798b740a0f01aa1e513b560d1351f18d09c8e881c503173acbede7e54009"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/order/shipment/index.vue",
+    "target": "src/views/wms/order/shipment/index.vue",
+    "sourceSha256": "de76c2ef37a0286927a467e5b9c02ad1283f7c5bc8c92de15b82211197e4ad25"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/utils/constants.ts",
+    "target": "src/views/wms/utils/constants.ts",
+    "sourceSha256": "f15b7adfc5e9d34ac49f66818e8804eb6d5b18fa199084c8947974ffa71129b1"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/utils/format.ts",
+    "target": "src/views/wms/utils/format.ts",
+    "sourceSha256": "deb4d591798479acb4a9e6d6bb9b20e00235642853c74098d48a70d039eabdc2"
+  },
+  {
+    "source": "ERP/qingzhou-ui-admin-vue3/src/views/wms/utils/order.ts",
+    "target": "src/views/wms/utils/order.ts",
+    "sourceSha256": "6e0edbec6fe5f174e636af7e7b1b274642ecced1db981220b1287bf8be30b51b"
+  }
+]

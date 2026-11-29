@@ -1,0 +1,223 @@
+{
+  "common_status": [
+    {
+      "label": "开启",
+      "value": "0",
+      "colorType": "primary"
+    },
+    {
+      "label": "关闭",
+      "value": "1",
+      "colorType": "info"
+    }
+  ],
+  "erp_audit_status": [
+    {
+      "label": "未审核",
+      "value": "10",
+      "colorType": "default"
+    },
+    {
+      "label": "已审核",
+      "value": "20",
+      "colorType": "success"
+    }
+  ],
+  "erp_stock_record_biz_type": [
+    {
+      "label": "其它入库",
+      "value": "10",
+      "colorType": ""
+    },
+    {
+      "label": "其它入库（作废）",
+      "value": "11",
+      "colorType": "danger"
+    },
+    {
+      "label": "其它出库",
+      "value": "20",
+      "colorType": ""
+    },
+    {
+      "label": "其它出库（作废）",
+      "value": "21",
+      "colorType": "danger"
+    },
+    {
+      "label": "调拨入库",
+      "value": "30",
+      "colorType": ""
+    },
+    {
+      "label": "调拨入库（作废）",
+      "value": "31",
+      "colorType": "danger"
+    },
+    {
+      "label": "调拨出库",
+      "value": "32",
+      "colorType": ""
+    },
+    {
+      "label": "调拨出库（作废）",
+      "value": "33",
+      "colorType": "danger"
+    },
+    {
+      "label": "盘盈入库",
+      "value": "40",
+      "colorType": ""
+    },
+    {
+      "label": "盘盈入库（作废）",
+      "value": "41",
+      "colorType": "danger"
+    },
+    {
+      "label": "盘亏出库",
+      "value": "42",
+      "colorType": ""
+    },
+    {
+      "label": "盘亏出库（作废）",
+      "value": "43",
+      "colorType": "danger"
+    },
+    {
+      "label": "销售出库",
+      "value": "50",
+      "colorType": ""
+    },
+    {
+      "label": "销售出库（作废）",
+      "value": "51",
+      "colorType": "danger"
+    },
+    {
+      "label": "销售退货入库",
+      "value": "60",
+      "colorType": ""
+    },
+    {
+      "label": "销售退货入库（作废）",
+      "value": "61",
+      "colorType": "danger"
+    },
+    {
+      "label": "采购入库",
+      "value": "70",
+      "colorType": ""
+    },
+    {
+      "label": "采购入库（作废）",
+      "value": "71",
+      "colorType": "danger"
+    },
+    {
+      "label": "采购退货出库",
+      "value": "80",
+      "colorType": ""
+    },
+    {
+      "label": "采购退货出库（作废）",
+      "value": "81",
+      "colorType": "danger"
+    }
+  ],
+  "wms_merchant_type": [
+    {
+      "value": "1",
+      "label": "客户",
+      "colorType": "primary"
+    },
+    {
+      "value": "2",
+      "label": "供应商",
+      "colorType": "success"
+    },
+    {
+      "value": "3",
+      "label": "客户/供应商",
+      "colorType": "info"
+    }
+  ],
+  "wms_order_status": [
+    {
+      "label": "草稿",
+      "value": "0",
+      "colorType": "info"
+    },
+    {
+      "label": "已完成",
+      "value": "4",
+      "colorType": "success"
+    },
+    {
+      "label": "已作废",
+      "value": "5",
+      "colorType": "danger"
+    }
+  ],
+  "wms_order_type": [
+    {
+      "label": "入库单",
+      "value": "1",
+      "colorType": "success"
+    },
+    {
+      "label": "出库单",
+      "value": "2",
+      "colorType": "danger"
+    },
+    {
+      "label": "移库单",
+      "value": "3",
+      "colorType": "primary"
+    },
+    {
+      "label": "盘库单",
+      "value": "4",
+      "colorType": "warning"
+    }
+  ],
+  "wms_receipt_order_type": [
+    {
+      "label": "生产入库",
+      "value": "100",
+      "colorType": "success"
+    },
+    {
+      "label": "采购入库",
+      "value": "101",
+      "colorType": "primary"
+    },
+    {
+      "label": "退货入库",
+      "value": "102",
+      "colorType": "warning"
+    },
+    {
+      "label": "归还入库",
+      "value": "103",
+      "colorType": "info"
+    }
+  ],
+  "wms_shipment_order_type": [
+    {
+      "label": "退货出库",
+      "value": "200",
+      "colorType": "warning"
+    },
+    {
+      "label": "销售出库",
+      "value": "201",
+      "colorType": "primary"
+    },
+    {
+      "label": "生产出库",
+      "value": "202",
+      "colorType": "success"
+    }
+  ]
+}
